@@ -20,7 +20,7 @@ Once deployment finishes, open the web app's default domain from its Azure porta
 
 ### Deploy with GitHub Actions
 
-The workflow in `.github/workflows/deploy-azure.yml` checks the app and deploys it to the `fourlanes` production slot when changes are pushed to `main`, or when started manually from the Actions tab. It uses Azure OpenID Connect, so configure an Azure identity with access to the web app and a federated credential for this GitHub repository and its `main` branch. Add these repository secrets in GitHub under **Settings → Secrets and variables → Actions**:
+The workflow in `.github/workflows/main_fourlanes.yml` checks the app and deploys it to the `fourlanes` production slot when changes are pushed to `main`, or when started manually from the Actions tab. It uses Azure OpenID Connect, so configure an Azure identity with access to the web app and a federated credential for this GitHub repository and its `main` branch. Add these repository secrets in GitHub under **Settings → Secrets and variables → Actions**:
 
 - `AZURE_CLIENT_ID`: the Azure identity's client ID.
 - `AZURE_TENANT_ID`: the Microsoft Entra tenant ID.
