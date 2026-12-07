@@ -2,6 +2,7 @@
   "name": "hello-azure-node",
   "version": "1.0.0",
   "private": true,
+  "packageManager": "pnpm@12.26.0",
   "description": "A simple Node.js app ready for Azure App Service",
   "main": "server.js",
   "scripts": {
